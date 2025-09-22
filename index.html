@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Typing Tester </title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <h1 class="logo">Typing Tester</h1>
+      <div class="controls">
+        <label class="small">Time
+          <select id="timeSelect">
+            <option value="15">15s</option>
+            <option value="30" selected>30s</option>
+            <option value="60">60s</option>
+          </select>
+        </label>
+        <button id="startBtn" class="btn">Start</button>
+        <button id="restartBtn" class="btn alt">Restart</button>
+      </div>
+    </header>
+
+    <section class="display">
+      <!-- Passage container: characters are individual spans -->
+      <div id="passage" class="passage" aria-live="polite"></div>
+    </section>
+
+    <div class="statsbar">
+      <div>Time Left: <span id="timeLeft">30</span>s</div>
+      <div>WPM: <span id="wpm">0</span></div>
+      <div>Accuracy: <span id="accuracy">100</span>%</div>
+    </div>
+
+    <!-- Invisible input to capture IME & focus (keeps accessibility) -->
+    <input id="hiddenInput" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" type="text" class="hidden-input" aria-hidden="true" />
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
